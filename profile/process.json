@@ -1,0 +1,166 @@
+{
+ "type": "process",
+ "name": "Course 0.20 mm",
+ "from": "User",
+ "version": "2.5.4.0",
+ "inherits": "",
+ "instantiation": "true",
+ "print_settings_id": "Course 0.20 mm",
+ "compatible_printers": [
+  "Course Printer 220"
+ ],
+ "layer_height": "0.2",
+ "initial_layer_print_height": "0.2",
+ "line_width": "0.45",
+ "initial_layer_line_width": "0.45",
+ "outer_wall_line_width": "0.45",
+ "inner_wall_line_width": "0.45",
+ "top_surface_line_width": "0.45",
+ "sparse_infill_line_width": "0.45",
+ "internal_solid_infill_line_width": "0.45",
+ "support_line_width": "0.45",
+ "wall_generator": "classic",
+ "wall_loops": "2",
+ "wall_sequence": "inner wall/outer wall",
+ "is_infill_first": "0",
+ "only_one_wall_top": "0",
+ "detect_thin_wall": "0",
+ "precise_outer_wall": "0",
+ "extra_perimeters_on_overhangs": "0",
+ "top_shell_layers": "4",
+ "bottom_shell_layers": "3",
+ "top_shell_thickness": "0",
+ "bottom_shell_thickness": "0",
+ "ensure_vertical_shell_thickness": "ensure_all",
+ "top_surface_pattern": "monotonic",
+ "bottom_surface_pattern": "monotonic",
+ "sparse_infill_density": "15%",
+ "sparse_infill_pattern": "grid",
+ "infill_direction": "45",
+ "infill_wall_overlap": "15%",
+ "minimum_sparse_infill_area": "15",
+ "infill_combination": "0",
+ "reduce_infill_retraction": "1",
+ "seam_position": "aligned",
+ "staggered_inner_seams": "0",
+ "seam_gap": "10%",
+ "elefant_foot_compensation": "0",
+ "xy_hole_compensation": "0",
+ "xy_contour_compensation": "0",
+ "precise_z_height": "0",
+ "resolution": "0.012",
+ "enable_arc_fitting": "0",
+ "bridge_flow": "1",
+ "thick_bridges": "0",
+ "ironing_type": "no ironing",
+ "spiral_mode": "0",
+ "print_sequence": "by layer",
+ "enable_prime_tower": "0",
+ "skirt_loops": "1",
+ "skirt_distance": "3",
+ "skirt_height": "1",
+ "min_skirt_length": "0",
+ "draft_shield": "disabled",
+ "brim_type": "no_brim",
+ "brim_width": "5",
+ "brim_object_gap": "0",
+ "raft_layers": "0",
+ "enable_support": "0",
+ "support_type": "normal(auto)",
+ "support_style": "default",
+ "support_threshold_angle": "40",
+ "support_on_build_plate_only": "0",
+ "support_top_z_distance": "0.2",
+ "support_bottom_z_distance": "0.2",
+ "support_interface_top_layers": "2",
+ "support_interface_bottom_layers": "2",
+ "support_interface_spacing": "0.5",
+ "support_base_pattern_spacing": "2.5",
+ "support_object_xy_distance": "0.4",
+ "support_remove_small_overhang": "1",
+ "independent_support_layer_height": "0",
+ "bridge_no_support": "0",
+ "initial_layer_speed": [
+  "25"
+ ],
+ "initial_layer_infill_speed": [
+  "40"
+ ],
+ "outer_wall_speed": [
+  "50"
+ ],
+ "inner_wall_speed": [
+  "80"
+ ],
+ "sparse_infill_speed": [
+  "100"
+ ],
+ "internal_solid_infill_speed": [
+  "80"
+ ],
+ "top_surface_speed": [
+  "50"
+ ],
+ "gap_infill_speed": [
+  "50"
+ ],
+ "bridge_speed": [
+  "30"
+ ],
+ "internal_bridge_speed": [
+  "50"
+ ],
+ "support_speed": [
+  "80"
+ ],
+ "support_interface_speed": [
+  "50"
+ ],
+ "travel_speed": [
+  "150"
+ ],
+ "enable_overhang_speed": [
+  "1"
+ ],
+ "overhang_1_4_speed": [
+  "0"
+ ],
+ "overhang_2_4_speed": [
+  "40"
+ ],
+ "overhang_3_4_speed": [
+  "25"
+ ],
+ "overhang_4_4_speed": [
+  "10"
+ ],
+ "default_acceleration": [
+  "1500"
+ ],
+ "outer_wall_acceleration": [
+  "1000"
+ ],
+ "inner_wall_acceleration": [
+  "1500"
+ ],
+ "top_surface_acceleration": [
+  "1000"
+ ],
+ "sparse_infill_acceleration": [
+  "1500"
+ ],
+ "initial_layer_acceleration": [
+  "500"
+ ],
+ "travel_acceleration": [
+  "1500"
+ ],
+ "accel_to_decel_enable": "0",
+ "default_jerk": "0",
+ "gcode_comments": "0",
+ "gcode_label_objects": "0",
+ "exclude_object": "0",
+ "gcode_add_line_number": "0",
+ "filename_format": "{input_filename_base}.gcode",
+ "reduce_crossing_wall": "0"
+}

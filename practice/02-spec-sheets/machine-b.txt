@@ -1,0 +1,16 @@
+MACHINE B                                (made up for the course)
+
+"Room for big ideas."
+
+Build volume             300 x 300 x 400 mm (X x Y x Z)
+Motion                   bed moves in Y
+Nozzle                   0.4 mm, hardened steel
+Highest nozzle temp.     300 degrees C
+Highest bed temp.        110 degrees C
+Extruder                 Bowden
+Hot end, highest flow    20 mm3 a second (PLA)
+Highest speed            180 mm/s
+Levelling                by hand, four screws
+Filament                 1.75 mm
+Power                    500 W at most
+After a power cut        the print is lost

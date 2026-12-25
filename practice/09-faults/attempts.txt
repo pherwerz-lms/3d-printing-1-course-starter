@@ -1,0 +1,16 @@
+ONE PART, THREE ATTEMPTS                 (made up for the course)
+
+Part       two hooks on one plate, 80 mm long, PLA, dry reel
+Printer    direct drive, 0.4 mm nozzle, moving bed
+
+                      Attempt 1     Attempt 2     Attempt 3
+Nozzle                230 C         210 C         210 C
+Bed                   60 C          60 C          60 C
+Layer height          0.2 mm        0.2 mm        0.2 mm
+Retraction            0.4 mm        0.4 mm        0.4 mm
+Brim                  none          none          5 mm
+
+What was seen
+Attempt 1   A web of strings between the hooks. One corner lifted by 1 mm.
+Attempt 2   Far fewer strings, some are left. The corner lifted again.
+Attempt 3   All corners flat. A few strings between the hooks, as before.

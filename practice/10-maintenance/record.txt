@@ -1,0 +1,37 @@
+STATE OF A MACHINE                       (made up for the course)
+
+Bed moves in Y, head in X. 640 hours in all. Last full maintenance at 410 hours.
+
+What was found today, machine unplugged and cold
+
+Job A   X belt: flaps when plucked, no clear note.
+Job B   Nozzle: thread straight and even. Changed at 520 hours.
+Job C   Cable to the bed: the insulation is cracked at the bend, copper can be seen.
+Job D   Bed sheet: washed yesterday, first layers hold.
+Job E   Rails: dry. The manual says: grease every 200 hours.
+
+What the course says about the order
+1. What can hurt somebody.   2. What spoils parts now.   3. What wears the machine.
+
+The last twenty prints
+No.  Part        Result
+ 1   clip        good
+ 2   clip        good
+ 3   box         good
+ 4   lamp foot   failed: reel had a knot
+ 5   box         good
+ 6   hook        good
+ 7   hook        good
+ 8   sign        good
+ 9   box         failed: layers shifted to the left at 14 mm
+10   clip        good
+11   clip        good
+12   hook        good
+13   box         failed: layers shifted to the right at 31 mm
+14   clip        good
+15   sign        good
+16   sign        failed: came loose, bed was dirty
+17   hook        good
+18   box         failed: layers shifted to the left at 8 mm
+19   clip        good
+20   sign        good

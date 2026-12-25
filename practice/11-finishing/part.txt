@@ -1,0 +1,11 @@
+A PART TO FINISH                         (made up for the course)
+
+Part       holder for a small LED lamp, PLA, printed in two halves
+Print      0.28 mm layers, support under both arms, still on the bed at 55 C
+Joint      the halves meet on a flat face of 20 x 12 mm; in one place there is
+           a gap of about 0.5 mm
+Fit        a hole of 12 mm must take the lamp's neck
+Look       the outer faces are seen, and will be painted white
+Load       the lamp weighs 300 g and hangs on the joint
+You have   paper of grit 120, 220, 400 and 800 (wet/dry), superglue, two-part
+           epoxy, primer and white paint

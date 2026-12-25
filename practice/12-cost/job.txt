@@ -1,0 +1,10 @@
+A JOB TO COST                            (prices stated for the exercise)
+
+                         One part      Plate of six
+Total filament           24 g          144 g
+Time                     1.5 hours     8.4 hours
+
+PLA                      50,000 naira a kilogram
+Electricity              209.50 naira a kWh, 100 W on average (an assumption)
+Machine                  600,000 naira with repairs, 3,000 hours of life
+Failed prints            10% on top of the sum

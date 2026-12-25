@@ -1,0 +1,165 @@
+{
+ "type": "machine",
+ "name": "Course Printer 220",
+ "from": "User",
+ "version": "2.5.4.0",
+ "inherits": "",
+ "instantiation": "true",
+ "printer_settings_id": "Course Printer 220",
+ "printer_model": "Generic Marlin Printer",
+ "printer_variant": "0.4",
+ "printer_technology": "FFF",
+ "gcode_flavor": "marlin",
+ "printer_structure": "i3",
+ "nozzle_type": [
+  "brass"
+ ],
+ "nozzle_diameter": [
+  "0.4"
+ ],
+ "extruder_type": [
+  "Direct Drive"
+ ],
+ "printable_area": [
+  "0x0",
+  "220x0",
+  "220x220",
+  "0x220"
+ ],
+ "printable_height": "250",
+ "bed_exclude_area": [
+  "0x0"
+ ],
+ "best_object_pos": "0.5x0.5",
+ "min_layer_height": [
+  "0.08"
+ ],
+ "max_layer_height": [
+  "0.32"
+ ],
+ "extruder_colour": [
+  "#FCE94F"
+ ],
+ "extruder_offset": [
+  "0x0"
+ ],
+ "retraction_length": [
+  "0.8"
+ ],
+ "retraction_speed": [
+  "40"
+ ],
+ "deretraction_speed": [
+  "40"
+ ],
+ "retraction_minimum_travel": [
+  "1.5"
+ ],
+ "retract_when_changing_layer": [
+  "1"
+ ],
+ "retract_before_wipe": [
+  "0%"
+ ],
+ "wipe": [
+  "0"
+ ],
+ "wipe_distance": [
+  "0"
+ ],
+ "z_hop": [
+  "0"
+ ],
+ "retract_restart_extra": [
+  "0"
+ ],
+ "single_extruder_multi_material": "0",
+ "machine_max_speed_x": [
+  "300",
+  "300"
+ ],
+ "machine_max_speed_y": [
+  "300",
+  "300"
+ ],
+ "machine_max_speed_z": [
+  "10",
+  "10"
+ ],
+ "machine_max_speed_e": [
+  "50",
+  "50"
+ ],
+ "machine_max_acceleration_x": [
+  "2000",
+  "2000"
+ ],
+ "machine_max_acceleration_y": [
+  "2000",
+  "2000"
+ ],
+ "machine_max_acceleration_z": [
+  "200",
+  "200"
+ ],
+ "machine_max_acceleration_e": [
+  "5000",
+  "5000"
+ ],
+ "machine_max_acceleration_extruding": [
+  "2000",
+  "2000"
+ ],
+ "machine_max_acceleration_retracting": [
+  "2000",
+  "2000"
+ ],
+ "machine_max_acceleration_travel": [
+  "2000",
+  "2000"
+ ],
+ "machine_max_jerk_x": [
+  "8",
+  "8"
+ ],
+ "machine_max_jerk_y": [
+  "8",
+  "8"
+ ],
+ "machine_max_jerk_z": [
+  "0.4",
+  "0.4"
+ ],
+ "machine_max_jerk_e": [
+  "5",
+  "5"
+ ],
+ "machine_min_extruding_rate": [
+  "0",
+  "0"
+ ],
+ "machine_min_travel_rate": [
+  "0",
+  "0"
+ ],
+ "machine_start_gcode": "; Course Printer 220 start. For the slicer only: never send this to a real printer.\nG90 ; positions are absolute\nM83 ; filament lengths are relative\nM140 S[first_layer_bed_temperature] ; heat the bed\nM104 S150 ; warm the nozzle a little\nM190 S[first_layer_bed_temperature] ; wait for the bed\nG28 ; home all axes\nG1 Z5 F600 ; lift\nM109 S[first_layer_temperature] ; heat the nozzle and wait\nG1 X5 Y5 Z0.3 F6000 ; go to the front corner\nG1 X105 E15 F1200 ; priming line\nG92 E0 ; count filament from zero\n; end of the start sequence",
+ "machine_end_gcode": "; Course Printer 220 end\nG91 ; positions are relative\nG1 E-2 Z5 F1800 ; pull back and lift\nG90 ; positions are absolute\nG1 X5 Y210 F6000 ; bring the bed forward\nM104 S0 ; nozzle off\nM140 S0 ; bed off\nM107 ; fan off\nM84 ; motors off",
+ "before_layer_change_gcode": "G92 E0",
+ "layer_change_gcode": "",
+ "change_filament_gcode": "",
+ "machine_pause_gcode": "M0",
+ "thumbnails": "",
+ "use_relative_e_distances": "1",
+ "use_firmware_retraction": "0",
+ "support_air_filtration": "0",
+ "support_chamber_temp_control": "0",
+ "auxiliary_fan": "0",
+ "fan_speedup_time": "0",
+ "fan_kickstart": "0",
+ "time_cost": "0",
+ "emit_machine_limits_to_gcode": "0",
+ "default_filament_profile": [
+  "Course PLA"
+ ],
+ "default_print_profile": "Course 0.20 mm"
+}

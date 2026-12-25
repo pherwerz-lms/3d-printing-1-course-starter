@@ -1,0 +1,16 @@
+MACHINE A                                (made up for the course)
+
+"The fast one for your desk! Up to 500 mm/s!"
+
+Build volume             180 x 180 x 180 mm (X x Y x Z)
+Motion                   bed moves in Y
+Nozzle                   0.4 mm, brass
+Highest nozzle temp.     240 degrees C
+Highest bed temp.        80 degrees C
+Extruder                 direct drive
+Hot end, highest flow    15 mm3 a second (PLA)
+Highest speed            500 mm/s
+Levelling                automatic, with a probe
+Filament                 1.75 mm
+Power                    350 W at most
+After a power cut        asks whether to go on

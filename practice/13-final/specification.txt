@@ -1,0 +1,12 @@
+SPECIFICATION: SHELF CLIP
+
+File          shelf-clip.stl (or .step)
+Size          30 x 40 x 32 mm
+What for      It is pushed over the front edge of a shelf board, 20 mm thick, and
+              holds a cable with a screw through its upper arm.
+Load          The board bends the two arms apart. The clip must not split between
+              its layers, neither in an arm nor in a corner. THIS COMES FIRST.
+Smooth face   The back of the C, 30 x 32 mm, is seen. No support may touch it.
+Weight        12.5 g or less on the slicer, support included
+Walls         3 or more
+Material      Course PLA, process Course 0.20 mm, infill 15%, support switched on
